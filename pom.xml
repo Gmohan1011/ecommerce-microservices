@@ -19,6 +19,7 @@
     <description>E-Commerce Microservices Architecture with Spring Cloud, JWT, and RestTemplate</description>
 
     <modules>
+        <module>config-server</module>
         <module>discovery-service</module>
         <module>api-gateway</module>
         <module>auth-service</module>
